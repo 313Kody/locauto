@@ -6,3 +6,7 @@ h1.centre {
  padding-bottom: 20%;
  text-align: center;
 } 
+p {
+    padding-left: 30%;
+    padding-bottom: 60%;
+}
